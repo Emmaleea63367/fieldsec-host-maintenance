@@ -1,0 +1,128 @@
+{
+  "machines": {
+    "ctl-a": {
+      "revision": 8,
+      "keep": [
+        "playback"
+      ]
+    },
+    "ctl-b": {
+      "revision": 2,
+      "keep": [
+        "ticket"
+      ]
+    }
+  },
+  "requests": {
+    "a1": [
+      "maint-a",
+      "ctl-a",
+      8,
+      {
+        "read": 1,
+        "replace-setting": 5
+      }
+    ],
+    "a2": [
+      "maint-b",
+      "ctl-a",
+      8,
+      {
+        "replace-setting": 4
+      }
+    ],
+    "a3": [
+      "maint-a",
+      "ctl-b",
+      2,
+      {
+        "read": 1
+      }
+    ]
+  },
+  "reviews": [
+    [
+      "a1",
+      [
+        "read",
+        "replace-setting"
+      ],
+      22
+    ],
+    [
+      "a2",
+      [
+        "replace-setting"
+      ],
+      24
+    ],
+    [
+      "a3",
+      [
+        "read"
+      ],
+      24
+    ]
+  ],
+  "quota": 8,
+  "records": [
+    [
+      6,
+      "execute",
+      "a1",
+      "replace-setting",
+      "started"
+    ],
+    [
+      7,
+      "record",
+      "a1",
+      "replace-setting",
+      "write-failed"
+    ],
+    [
+      8,
+      "execute",
+      "a1",
+      "replace-setting",
+      "unknown"
+    ],
+    [
+      11,
+      "observe",
+      "ctl-a",
+      9,
+      "playback",
+      "up"
+    ],
+    [
+      13,
+      "revoke",
+      "a1"
+    ],
+    [
+      15,
+      "rights",
+      "maint-a",
+      "ctl-a",
+      "session",
+      "unknown"
+    ],
+    [
+      16,
+      "execute",
+      "a1",
+      "replace-setting",
+      "confirmed"
+    ]
+  ],
+  "observers": [
+    "host-executor",
+    "recorder",
+    "desk-security"
+  ],
+  "settingTarget": {
+    "a1": "feature-locality",
+    "a2": "feature-locality"
+  }
+}
