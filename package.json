@@ -8,6 +8,8 @@
   },
   "scripts": {
     "test": "node --test",
-    "inspect": "node tools/read-feed.mjs"
+    "inspect": "node tools/read-feed.mjs",
+    "scenario": "node tools/scenario.mjs",
+    "serve": "node tools/serve.mjs"
   }
 }
