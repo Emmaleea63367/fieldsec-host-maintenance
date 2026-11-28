@@ -105,7 +105,7 @@
       "rights",
       "maint-a",
       "ctl-a",
-      "session",
+      "session-a",
       "unknown"
     ],
     [
@@ -114,6 +114,22 @@
       "a1",
       "replace-setting",
       "confirmed"
+    ],
+    [
+      17,
+      "rights",
+      "maint-a",
+      "ctl-a",
+      "session-a",
+      "revoked"
+    ],
+    [
+      18,
+      "observe",
+      "ctl-a",
+      9,
+      "playback",
+      "up"
     ]
   ],
   "observers": [
@@ -124,5 +140,26 @@
   "settingTarget": {
     "a1": "feature-locality",
     "a2": "feature-locality"
-  }
+  },
+  "sessions": [
+    [
+      "session-a",
+      "ctl-a",
+      "maint-a",
+      [
+        "read",
+        "replace-setting"
+      ],
+      "active"
+    ],
+    [
+      "session-b",
+      "ctl-b",
+      "maint-a",
+      [
+        "read"
+      ],
+      "active"
+    ]
+  ]
 }
